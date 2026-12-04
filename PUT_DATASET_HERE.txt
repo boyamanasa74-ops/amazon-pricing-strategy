@@ -1,0 +1,1 @@
+Place the downloaded Kaggle CSV here and rename it amazon.csv.

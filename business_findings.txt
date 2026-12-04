@@ -1,0 +1,1 @@
+Amazon India Pricing Strategy - Findings\nDiscount-rating correlation: -0.162\nOverall descriptive reference band: 20–40%\n\nImportant: rating_count is used only as a demand proxy, not units sold.\nThese are observational patterns and do not prove discount causes demand.\n
